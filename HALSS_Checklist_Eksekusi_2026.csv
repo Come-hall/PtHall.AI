@@ -1,0 +1,8 @@
+Kategori,Tugas Eksekusi,Status Verifikasi,Penanggung Jawab
+Smart Contract,Penyelesaian finalisasi kode kontrak ERC-20 HALSS,Siap Diuji,Lead Smart Contract Eng.
+Audit Teknis,Penyelesaian audit pihak ketiga dan publikasi laporan,Dalam Proses,Tim Keamanan Independen
+Testnet,Pelaksanaan simulasi beban komputasi integrasi AI,Menunggu Jadwal,Backend Architecture Team
+Likuiditas,Konfigurasi multisig pool dan pengaturan timelock DEX,Menunggu Audit,Treasury & Operations
+Legal,Penandatanganan final opini hukum utilitas token,Siap Tinjau,Legal & Compliance Counsel
+Publikasi,Distribusi portal dokumentasi teknis dan repositori publik,Siap Rilis,Developer Relations Team
+Mainnet & TGE,"Pelaksanaan TGE, penambahan likuiditas, dan aktivasi bot burn",Dijadwalkan Q3 2026,Core Executive Board
